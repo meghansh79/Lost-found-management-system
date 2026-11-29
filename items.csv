@@ -1,0 +1,21 @@
+id,type,name,category,location,date,contact,status
+1,lost,black water bottle,Bottle,Library,2026-11-18,Rahul 98XXXXXX11,open
+2,lost,blue id card,ID Card,Cafeteria,2026-11-19,Ananya 98XXXXXX12,open
+3,lost,silver laptop charger,Charger,Block A,2026-11-20,Karan 98XXXXXX13,open
+4,lost,physics notebook,Book,Lab,2026-11-17,Sneha 98XXXXXX14,open
+5,lost,black backpack,Bag,Auditorium,2026-11-21,Aman 98XXXXXX15,open
+6,lost,house keys with red keychain,Keys,Hostel Gate,2026-11-22,Divya 98XXXXXX16,open
+7,lost,wireless earbuds,Electronics,Sports Ground,2026-11-23,Vikram 98XXXXXX17,open
+8,found,black steel bottle,Bottle,Library,2026-11-19,Security Desk 98XXXXXX01,open
+9,found,blue id card,ID Card,Cafeteria,2026-11-20,Security Desk 98XXXXXX01,open
+10,found,laptop charger,Charger,Block B,2026-11-21,Meera 98XXXXXX02,open
+11,found,green notebook,Book,Library,2026-11-18,Rohit 98XXXXXX03,open
+12,found,red umbrella,Other,Block A,2026-11-21,Security Desk 98XXXXXX01,open
+13,found,black bag,Bag,Auditorium,2026-11-22,Nitin 98XXXXXX04,open
+14,found,keys with red keychain,Keys,Hostel Gate,2026-11-23,Guard 98XXXXXX05,open
+15,found,white earbuds case,Electronics,Library,2026-11-24,Isha 98XXXXXX06,open
+16,lost,grey hoodie,Clothing,Cafeteria,2026-11-10,Pooja 98XXXXXX18,returned
+17,found,grey hoodie,Clothing,Cafeteria,2026-11-11,Security Desk 98XXXXXX01,returned
+18,lost,calculator,Electronics,Block B,2026-11-24,Sahil 98XXXXXX19,open
+19,found,silver water bottle,Bottle,Cafeteria,2026-11-24,Tanya 98XXXXXX07,open
+20,found,scientific calculator,Electronics,Block B,2026-11-25,Gaurav 98XXXXXX08,open
